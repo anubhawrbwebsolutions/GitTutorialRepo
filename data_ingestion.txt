@@ -4,3 +4,4 @@ Master here. Let me also cotribute to the project.
 
 
 I am fixing this bug.
+This bug is fixed now.
